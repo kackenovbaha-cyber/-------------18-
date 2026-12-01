@@ -3,16 +3,351 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <title>SEEDRA</title>
 </head>
 <body>
-    
-   
-      <script src="./js/task1.js"></script>
-      <script src="./js/task2.js"></script>
-      <script src="./js/task3.js"></script>
-      <script src="./js/task4.js"></script>
-      <script src="./js/task5.js"></script>
-   
+    <header class="header">
+        <div class="header__inner">
+            <a class="logo" href="#" aria-label="SEEDRA home">
+                <img src="img/logo.svg" alt="SEEDRA">
+            </a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a class="nav__link" href="#products">ALL PRODUCTS</a>
+                <a class="nav__link" href="#about">ABOUT SEEDRA</a>
+                <a class="nav__link" href="#blog">OUR BLOG</a>
+                <a class="nav__link" href="#footer">CONTACTS</a>
+            </nav>
+
+            <div class="social">
+                <a href="#" aria-label="Instagram">
+                    <img class="social__icon" src="img/instagram.svg" alt="">
+                </a>
+                <a href="#" aria-label="Facebook">
+                    <img class="social__icon" src="img/facebook.svg" alt="">
+                </a>
+            </div>
+
+            <label class="search" aria-label="Search">
+                <input class="search__input" type="search" placeholder="Search" aria-label="Search products">
+            </label>
+
+            <div class="actions">
+                <button class="actions__button" type="button" aria-label="Favorites">
+                    <img class="actions__icon" src="img/zip/heart/24/Outline.png" alt="">
+                </button>
+                <button class="actions__button" type="button" aria-label="Cart">
+                    <img class="actions__icon" src="img/cart.svg" alt="">
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__content">
+                <h1 class="hero__title" id="hero-title">SEEDRA Basil Seeds for<br>Indoor and Outdoor Planting</h1>
+                <p class="hero__description">
+                    Be sure of our quality - the freshest batches of this season. Non-GMO,
+                    Heirloom - our seeds were tested and have the best germination ratings.
+                    Your easy growing experience is our guarantee.
+                </p>
+                <div class="hero__price">
+                    <img class="hero__price-icon" src="img/fire.png" alt="">
+                    <strong class="hero__price-current">$12.56</strong>
+                    <del class="hero__price-old">$15.56</del>
+                </div>
+                <div class="hero__buttons">
+                    <button class="button button_primary" type="button">Add to cart</button>
+                    <a class="button button_light" href="#products">Discover</a>
+                </div>
+            </div>
+            <div class="hero__art" aria-hidden="true">
+                <img class="hero__composition" fetchpriority="high" src="img/seed-product-composition.png" alt="">
+            </div>
+        </section>
+
+        <section class="seed-note" aria-label="Our seeds">
+            <div class="seed-note__decoration seed-note__decoration_left" aria-hidden="true">
+                <img class="seed-note__leaf" src="assets/Group-1.png" alt="">
+                <img class="seed-note__left-seed" src="assets/Group.png" alt="">
+                <img class="seed-note__left-kernel" src="assets/Frame.png" alt="">
+                <img class="seed-note__left-herb" src="assets/Group-2.png" alt="">
+            </div>
+            <div class="seed-note__decoration seed-note__decoration_right" aria-hidden="true">
+                <img class="seed-note__right-seed" src="img/Frame (9).svg" alt="">
+                <img class="seed-note__right-kernel" src="assets/Frame-2.png" alt="">
+                <img class="seed-note__right-grain" src="assets/Frame-1.png" alt="">
+                <img class="seed-note__right-leaf" src="assets/Group-1.png" alt="">
+            </div>
+            <h2 class="seed-note__title">We sell seeds</h2>
+            <p class="seed-note__text">that always sprout and gardening supplies which never break</p>
+        </section>
+
+        <section class="products" id="products" aria-labelledby="products-title">
+            <div class="products__header">
+                <h2 class="products__title" id="products-title">Our products.</h2>
+                <a class="products__view" href="#products">View all (12)</a>
+            </div>
+            <div class="categories" aria-label="Product categories">
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/all.svg" alt="">
+                    ALL
+                </button>
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/bundles.svg" alt="">
+                    BUNDLES
+                </button>
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/herbs.svg" alt="">
+                    HERBS
+                </button>
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/vegetables.svg" alt="">
+                    VEGETABLES
+                </button>
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/fruits.svg" alt="">
+                    FRUITS
+                </button>
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/supplies.svg" alt="">
+                    SUPPLIES
+                </button>
+                <button class="category" type="button">
+                    <img class="category__icon" src="img/categories/flowers.svg" alt="">
+                    FLOWERS
+                </button>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-card__photo">
+                        <img class="product-card__image" src="img/photos/cilantro.webp" alt="SEEDRA Cilantro Seeds for Planting Indoor and Outdoor">
+                        <button class="product-card__favorite" type="button" aria-label="Add cilantro to favorites">♡</button>
+                    </div>
+                    <div class="rating">
+                        <span aria-label="5 out of 5 stars">★★★★★</span> <small class="rating__count">(123)</small>
+                    </div>
+                    <h3 class="product-card__title">SEEDRA Cilantro Seeds for Planting Indoor and Outdoor</h3>
+                    <div class="product-card__bottom">
+                        <strong class="product-card__price">$12.56</strong>
+                        <button class="product-card__cart" type="button" aria-label="Add cilantro to cart"><img class="product-card__cart-icon" src="img/cart.svg" alt=""></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__photo">
+                        <img class="product-card__image" src="img/photos/corn.webp" alt="SEEDRA Corn - Bodacious Hybrid Seeds for Indoor and Outdoor Planting">
+                        <button class="product-card__favorite" type="button" aria-label="Add corn to favorites">♡</button>
+                    </div>
+                    <div class="rating">
+                        <span aria-label="5 out of 5 stars">★★★★★</span> <small class="rating__count">(123)</small>
+                    </div>
+                    <h3 class="product-card__title">SEEDRA Corn - Bodacious Hybrid Seeds for Indoor and Outdoor Planting</h3>
+                    <div class="product-card__bottom">
+                        <strong class="product-card__price">$12.56</strong>
+                        <button class="product-card__cart" type="button" aria-label="Add corn to cart"><img class="product-card__cart-icon" src="img/cart.svg" alt=""></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__photo">
+                        <img class="product-card__image" src="img/photos/spinach-seeds.webp" alt="SEEDRA Spinach Seeds for Indoor and Outdoor Planting">
+                        <button class="product-card__favorite" type="button" aria-label="Add spinach-seeds to favorites">♡</button>
+                    </div>
+                    <div class="rating">
+                        <span aria-label="5 out of 5 stars">★★★★★</span> <small class="rating__count">(123)</small>
+                    </div>
+                    <h3 class="product-card__title">SEEDRA Spinach Seeds for Indoor and Outdoor Planting</h3>
+                    <div class="product-card__bottom">
+                        <strong class="product-card__price">$12.56</strong>
+                        <button class="product-card__cart" type="button" aria-label="Add spinach-seeds to cart"><img class="product-card__cart-icon" src="img/cart.svg" alt=""></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__photo">
+                        <img class="product-card__image" src="img/photos/cilantro.webp" alt="SEEDRA Cilantro Seeds for Planting Indoor and Outdoor">
+                        <button class="product-card__favorite" type="button" aria-label="Add cilantro to favorites">♡</button>
+                    </div>
+                    <div class="rating">
+                        <span aria-label="5 out of 5 stars">★★★★★</span> <small class="rating__count">(123)</small>
+                    </div>
+                    <h3 class="product-card__title">SEEDRA Cilantro Seeds for Planting Indoor and Outdoor</h3>
+                    <div class="product-card__bottom">
+                        <strong class="product-card__price">$12.56</strong>
+                        <button class="product-card__cart" type="button" aria-label="Add cilantro to cart"><img class="product-card__cart-icon" src="img/cart.svg" alt=""></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__photo">
+                        <img class="product-card__image" src="img/photos/corn.webp" alt="SEEDRA Corn - Bodacious Hybrid Seeds for Indoor and Outdoor Planting">
+                        <button class="product-card__favorite" type="button" aria-label="Add corn to favorites">♡</button>
+                    </div>
+                    <div class="rating">
+                        <span aria-label="5 out of 5 stars">★★★★★</span> <small class="rating__count">(123)</small>
+                    </div>
+                    <h3 class="product-card__title">SEEDRA Corn - Bodacious Hybrid Seeds for Indoor and Outdoor Planting</h3>
+                    <div class="product-card__bottom">
+                        <strong class="product-card__price">$12.56</strong> <del class="product-card__old-price">$15.56</del>
+                        <button class="product-card__cart" type="button" aria-label="Add corn to cart"><img class="product-card__cart-icon" src="img/cart.svg" alt=""></button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__photo">
+                        <img class="product-card__image" src="img/photos/spinach-seeds.webp" alt="SEEDRA Spinach Seeds for Indoor and Outdoor Planting">
+                        <button class="product-card__favorite" type="button" aria-label="Add spinach-seeds to favorites">♡</button>
+                    </div>
+                    <div class="rating">
+                        <span aria-label="5 out of 5 stars">★★★★★</span> <small class="rating__count">(123)</small>
+                    </div>
+                    <h3 class="product-card__title">SEEDRA Spinach Seeds for Indoor and Outdoor Planting</h3>
+                    <div class="product-card__bottom">
+                        <strong class="product-card__price">$12.56</strong>
+                        <button class="product-card__cart" type="button" aria-label="Add spinach-seeds to cart"><img class="product-card__cart-icon" src="img/cart.svg" alt=""></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="blog" id="blog" aria-labelledby="blog-title">
+            <div class="products__header">
+                <h2 class="products__title" id="blog-title">Our blog.</h2>
+                <a class="products__view" href="#blog">Go to our blog</a>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card blog-card_wide">
+                    <div class="blog-card__content">
+                        <time class="blog-card__date" datetime="2021-09-12">
+                        <span aria-hidden="true">◷</span>12.09.2021</time>
+                        <h3 class="blog-card__title">How to plant spinach correctly in winter</h3>
+                        <p class="blog-card__text">In most areas, successive sowing can be done from early spring until early winter, but more often during hotter months.</p>
+                        <a class="button button_light" href="#about">Read</a>
+                    </div>
+                    <img class="blog-card__image" src="img/photos/spinach.webp" alt="Garden harvest">
+                </div>
+                <div class="blog-card blog-card_tall">
+                    <div class="blog-card__content">
+                        <time class="blog-card__date" datetime="2021-09-12">
+                        <span aria-hidden="true">◷</span>12.09.2021</time>
+                        <h3 class="blog-card__title">How to plant spinach correctly in winter</h3>
+                        <p class="blog-card__text">In most areas, successive sowing can be done from early spring until early winter, but more often during hotter months.</p>
+                        <a class="button button_light" href="#about">Read</a>
+                    </div>
+                    <img class="blog-card__image" src="img/photos/farmer.webp" alt="Garden harvest">
+                </div>
+                <div class="blog-card blog-card_small">
+                    <div class="blog-card__content">
+                        <time class="blog-card__date" datetime="2021-09-12">
+                        <span aria-hidden="true">◷</span>12.09.2021</time>
+                        <h3 class="blog-card__title">How to plant spinach correctly in winter</h3>
+
+                        <a class="button button_light" href="#about">Read</a>
+                    </div>
+                    <img class="blog-card__image" src="img/photos/strawberries.webp" alt="Garden harvest">
+                </div>
+                <div class="blog-card blog-card_small">
+                    <div class="blog-card__content">
+                        <time class="blog-card__date" datetime="2021-09-12">
+                        <span aria-hidden="true">◷</span>12.09.2021</time>
+                        <h3 class="blog-card__title">How to plant spinach correctly in winter</h3>
+
+                        <a class="button button_light" href="#about">Read</a>
+                    </div>
+                    <img class="blog-card__image" src="img/photos/strawberries.webp" alt="Garden harvest">
+                </div>
+            </div>
+        </section>
+        <section class="reviews" aria-labelledby="reviews-title">
+            <h2 class="reviews__title" id="reviews-title">What our clients say</h2>
+            <div class="review-grid">
+                <div class="review-card review-card_muted">
+                    <div class="review-card__author">
+                        <img class="review-card__avatar" src="img/photos/avatar.webp" alt="">
+                        <div>
+                            <h3 class="review-card__name">Carla Samantoes-Diego</h3>
+                            <time class="review-card__date" datetime="2021-09-12">12.09.2021</time>
+                        </div>
+                    </div>
+                    <div class="rating review-card__rating" role="img" aria-label="4.5 out of 5 stars">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star-half.svg" alt="" width="20" height="20">
+                    </div>
+                    <p class="review-card__text">SEEDRA Spinach Seeds - contains 600 seeds in 2 Packs and professional instructions created by PhD Helga George. Be sure of our quality - the freshest batches of this season. Non-GMO, Heirloom - our seeds were tested and have the best germination ratings.</p>
+                </div>
+                <div class="review-card review-card_active">
+                    <div class="review-card__author">
+                        <img class="review-card__avatar" src="img/photos/avatar.webp" alt="">
+                        <div>
+                            <h3 class="review-card__name">Carla Samantoes-Diego</h3>
+                            <time class="review-card__date" datetime="2021-09-12">12.09.2021</time>
+                        </div>
+                    </div>
+                    <div class="rating review-card__rating" role="img" aria-label="4.5 out of 5 stars">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star-half.svg" alt="" width="20" height="20">
+                    </div>
+                    <p class="review-card__text">SEEDRA Spinach Seeds - contains 600 seeds in 2 Packs and professional instructions created by PhD Helga George. Be sure of our quality - the freshest batches of this season. Non-GMO, Heirloom - our seeds were tested and have the best germination ratings.</p>
+                </div>
+                <div class="review-card review-card_muted">
+                    <div class="review-card__author">
+                        <img class="review-card__avatar" src="img/photos/avatar.webp" alt="">
+                        <div>
+                            <h3 class="review-card__name">Carla Samantoes-Diego</h3>
+                            <time class="review-card__date" datetime="2021-09-12">12.09.2021</time>
+                        </div>
+                    </div>
+                    <div class="rating review-card__rating" role="img" aria-label="4.5 out of 5 stars">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star.svg" alt="" width="20" height="20">
+                        <img class="review-card__star" src="img/star-half.svg" alt="" width="20" height="20">
+                    </div>
+                    <p class="review-card__text">SEEDRA Spinach Seeds - contains 600 seeds in 2 Packs and professional instructions created by PhD Helga George. Be sure of our quality - the freshest batches of this season. Non-GMO, Heirloom - our seeds were tested and have the best germination ratings.</p>
+                </div>
+            </div>
+            <div class="reviews__indicator" aria-hidden="true">
+                <span class="reviews__dot">
+                </span>
+                <span class="reviews__dot">
+                </span>
+                <span class="reviews__dot">
+                </span>
+            </div>
+        </section>
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="about__content">
+                <h2 class="about__title" id="about-title">Seedra helps to grow fast and efficient</h2>
+                <p class="about__text">SEEDRA Spinach Seeds - contains 600 seeds in 2 Packs and professional instructions created by PhD Helga George.</p>
+                <p class="about__text">Be sure of our quality - the freshest batches of this season. Non-GMO, Heirloom - our seeds were tested and have the best germination ratings.<br>Your easy growing experience is our guarantee.<br>Spinach common culinary uses: salads, soups, smoothies, lasagna, pizza, pies, risotto, and more.</p>
+                <p class="about__text">Proudly sourced in the USA - our garden seeds are grown, harvested, and packaged in the USA. We support local farmers and are happy to produce this American-made product.</p>
+            </div>
+            <img class="about__photo" src="img/photos/about.webp" alt="Gardener holding fresh tomatoes">
+        </section>
+    </main>
+    <footer class="footer" id="footer">
+        <div class="footer__inner">
+            <nav class="footer__nav" aria-label="Footer navigation">
+                <a class="footer__link" href="#products">ALL PRODUCTS</a>
+                <a class="footer__link" href="#about">ABOUT SEEDRA</a>
+                <a class="footer__link" href="#blog">OUR BLOG</a>
+                <a class="footer__logo footer__link" href="#" aria-label="SEEDRA home"><img src="img/logo.svg" alt="SEEDRA"></a>
+                <span>Terms&Conditions</span>
+                <span>Privacy Policy</span>
+            </nav>
+            <div class="footer__bottom">
+                <div class="social">
+                    <img class="social__icon" src="img/instagram.svg" alt="Instagram">
+                    <img class="social__icon" src="img/facebook.svg" alt="Facebook">
+                </div>
+                <small>All rights reserved</small>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
